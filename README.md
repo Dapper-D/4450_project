@@ -10,8 +10,8 @@
 .
 ├── README.md                     this file
 ├── setup.sh                      environment setup (idempotent, safe to re-run)
-├── artifact/                     <- PUT THE CLONED/DOWNLOADED ARTIFACT HERE
-│   └── (usenixsec2026-1832-artifact contents go here, unmodified, with its own LICENSE)
+├── artifact/                     
+│   └── (usenixsec2026-1832-artifact )
 ├── logs/
 │   ├── 01_setup.log              apt/venv/pip install, raw terminal output
 │   ├── 02_table2_quick.log       python reproduce/table2.py --quick
