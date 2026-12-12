@@ -1,0 +1,15 @@
+Setting up python3.12-venv (3.12.3-1ubuntu0.18) ...
+dapo@dapo-Virtualbox:~/Downloads/usenixsec2026-1832-artifact$ cd ~/Downloads/usenixsec2026-1832-artifact
+rm -rf venv
+python3 -m venv venv
+source venv/bin/activate
+pip install -r requirements.txt
+Collecting numpy==2.4.4 (from -r requirements.txt (line 9))
+  Downloading numpy-2.4.4-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting scipy==1.17.1 (from -r requirements.txt (line 10))
+  Downloading scipy-1.17.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (62 kB)
+Downloading numpy-2.4.4-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.6 MB)
+Downloading scipy-1.17.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (35.2 MB)
+Installing collected packages: numpy, scipy
+Successfully installed numpy-2.4.4 scipy-1.17.1
+(venv) dapo@dapo-Virtualbox:~/Downloads/usenixsec2026-1832-artifact$

@@ -1,0 +1,10 @@
+# Exact versions used to generate the frozen result CSVs and the paper's
+# tables/figures. These ship binary wheels for CPython 3.11-3.14, so
+# `pip install -r requirements.txt` works on a vanilla machine (e.g., a clean
+# Ubuntu 24.04 LTS / Python 3.12 install) without a C/Fortran toolchain.
+#
+# Any numpy >= 1.26 / scipy >= 1.11 reproduces every reported number within the
+# ~0.1% MAE statistical tolerance documented in the README; the pins below are
+# what we validated for bit-level reproducibility.
+numpy==2.4.4
+scipy==1.17.1

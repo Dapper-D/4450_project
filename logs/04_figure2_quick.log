@@ -1,0 +1,23 @@
+(venv) dapo@dapo-Virtualbox:~/Downloads/usenixsec2026-1832-artifact$ python reproduce/figure2.py --quick
+[--quick] Fire / eps=1.0 / m/n in {0.01,0.1,0.3} / 5 trials -> results/quick/poisoning_quick.csv
+
+=== Fire d=272 n=681174 ===
+  CSUZZ eps=1.00 m/n=0.010 influence=2.7533+/-0.0007
+  CSUZZ eps=1.00 m/n=0.100 influence=27.6242+/-0.0009
+  CSUZZ eps=1.00 m/n=0.300 influence=82.9070+/-0.0007
+      BC eps=1.00 m/n=0.010 influence=5.4103+/-0.0017
+      BC eps=1.00 m/n=0.100 influence=54.2497+/-0.0011
+      BC eps=1.00 m/n=0.300 influence=162.7849+/-0.0010
+      CZ eps=1.00 m/n=0.010 influence=5.4245+/-0.0006
+      CZ eps=1.00 m/n=0.100 influence=54.3286+/-0.0006
+      CZ eps=1.00 m/n=0.300 influence=163.0034+/-0.0008
+
+     LWY eps=1.00 m/n=0.010 influence=0.0281+/-0.0001
+     LWY eps=1.00 m/n=0.100 influence=0.2877+/-0.0001
+     LWY eps=1.00 m/n=0.300 influence=0.8668+/-0.0001
+    Ours eps=1.00 m/n=0.010 influence=0.0315+/-0.0001
+    Ours eps=1.00 m/n=0.100 influence=0.3350+/-0.0002
+    Ours eps=1.00 m/n=0.300 influence=1.0090+/-0.0004
+
+Results saved to /home/dapo/Downloads/usenixsec2026-1832-artifact/results/quick/poisoning_quick.csv
+(venv) dapo@dapo-Virtualbox:~/Downloads/usenixsec2026-1832-artifact$

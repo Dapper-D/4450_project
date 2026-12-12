@@ -1,0 +1,12 @@
+(venv) dapo@dapo-Virtualbox:~/Downloads/usenixsec2026-1832-artifact$ python reproduce/table3.py --quick
+AOL matched-b comparison: n=100000, d=16777216, delta=1e-10
+  d_h1 (LWY c=1 op point): 8685
+  d_h3 (LWY c=3 op point): 65
+==========
+   d_h | eps | our_k | our_MAE | our_p95 | our_msg | LWY_MAE | LWY_p95 | LWY_msg
+----------
+[--quick] d_h=65 / eps=1.0 / 5 trials -> results/quick/table3_quick.csv
+    65 | 1.00 |     1 |  32.554 |   79.77 |   1.064 |  32.536 |   79.83 |   1.063  (56.4s)
+
+Results saved to /home/dapo/Downloads/usenixsec2026-1832-artifact/results/quick/table3_quick.csv
+(venv) dapo@dapo-Virtualbox:~/Downloads/usenixsec2026-1832-artifact$

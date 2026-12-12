@@ -1,0 +1,8 @@
+# Python bytecode / virtualenvs — never part of the released artifact
+__pycache__/
+*.pyc
+venv/
+.venv/
+
+# Smoke-test output from `--quick`; regenerated on demand, not a paper result
+results/quick/
